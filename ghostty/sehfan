@@ -1,0 +1,35 @@
+background = #0f0f0f
+foreground = #d9d2ce
+cursor-color = #d9d2ce
+cursor-text = #0f0f0f
+selection-background = #262626
+selection-foreground = #d9d2ce
+palette = 0=#191919
+palette = 1=#ac8a8c
+palette = 2=#8aac8b
+palette = 3=#aca98a
+palette = 4=#8f8aac
+palette = 5=#ac8aac
+palette = 6=#8aabac
+palette = 7=#c5beba
+palette = 8=#767676
+palette = 9=#ac8a8c
+palette = 10=#8aac8b
+palette = 11=#c6a679
+palette = 12=#8f8aac
+palette = 13=#ac8aac
+palette = 14=#8aabac
+palette = 15=#d9d2ce
+
+# diff backgrounds: dark green / dark red slots of the 256-color palette,
+# softened (used by sehfan-claude-code and other diff tools)
+palette = 22=#1c2e1e
+palette = 28=#2f5232
+palette = 52=#331f22
+palette = 88=#5a3238
+
+# window chrome (titlebar and tab bar) follows the theme instead of the system
+window-theme = ghostty
+window-titlebar-background = #0f0f0f
+window-titlebar-foreground = #d9d2ce
+split-divider-color = #262626

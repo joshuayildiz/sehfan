@@ -1,0 +1,32 @@
+/* Sehfan tab bar for Ghostty (GTK). Loaded through gtk-custom-css. */
+headerbar,
+tabbar .box,
+tabbar tabbox {
+  background-color: #0f0f0f;
+  color: #d9d2ce;
+  box-shadow: none;
+}
+
+tabbar tab {
+  color: #808080;
+}
+
+tabbar tab:hover:not(:selected) {
+  background-color: #191919;
+}
+
+tabbar tab:selected {
+  background-color: #262626;
+  color: #d9d2ce;
+}
+
+tabbar tab .tab-indicator,
+tabbar tab:selected .tab-close-button:hover {
+  color: #ac8a8c;
+}
+
+taboverview > .overview,
+tabthumbnail .card {
+  background-color: #0f0f0f;
+  color: #d9d2ce;
+}
