@@ -1,0 +1,109 @@
+/* Sehfan for Firefox — overrides the active theme's colors in the browser UI.
+   Variable names checked against Firefox 161's own stylesheets. */
+:root {
+  --sehfan-bg: #0f0f0f;
+  --sehfan-bg-alt: #191919;
+  --sehfan-hl: #262626;
+  --sehfan-dim: #4c4c4c;
+  --sehfan-mid: #808080;
+  --sehfan-fg: #d9d2ce;
+  --sehfan-accent: #ac8a8c;
+  --sehfan-link: #8aabac;
+
+  /* no true white or black: remap Firefox's base tokens */
+  --color-white: var(--sehfan-fg) !important;
+  --color-black: var(--sehfan-bg) !important;
+
+  /* window frame */
+  --lwt-accent-color: var(--sehfan-bg) !important;
+  --lwt-accent-color-inactive: var(--sehfan-bg) !important;
+  --lwt-text-color: var(--sehfan-fg) !important;
+  --lwt-tab-line-color: var(--sehfan-accent) !important;
+  --lwt-header-image: none !important;
+  --lwt-additional-images: none !important;
+  --toolbox-background-color: var(--sehfan-bg) !important;
+  --toolbox-background-color-inactive: var(--sehfan-bg) !important;
+  --toolbox-text-color: var(--sehfan-fg) !important;
+  --toolbox-text-color-inactive: var(--sehfan-mid) !important;
+  --tabpanel-background-color: var(--sehfan-bg) !important;
+  --chrome-content-separator-color: var(--sehfan-hl) !important;
+  --tabs-navbar-separator-color: var(--sehfan-hl) !important;
+
+  /* toolbars */
+  --toolbar-background-color: var(--sehfan-bg) !important;
+  --toolbar-text-color: var(--sehfan-fg) !important;
+  --toolbarseparator-color: var(--sehfan-hl) !important;
+  --toolbarbutton-icon-fill: var(--sehfan-fg) !important;
+  --toolbarbutton-icon-fill-attention: var(--sehfan-accent) !important;
+  --toolbarbutton-background-color-hover: var(--sehfan-bg-alt) !important;
+  --toolbarbutton-background-color-active: var(--sehfan-hl) !important;
+
+  /* tabs */
+  --tab-background-color-selected: var(--sehfan-hl) !important;
+  --tab-background-color-hover: var(--sehfan-bg-alt) !important;
+  --tab-text-color-selected: var(--sehfan-fg) !important;
+  --tab-border-color-selected: transparent !important;
+  --tab-icon-fill-loading: var(--sehfan-accent) !important;
+  --tab-attention-dot-color: var(--sehfan-accent) !important;
+
+  /* url bar */
+  --toolbar-field-background-color: var(--sehfan-bg-alt) !important;
+  --toolbar-field-background-color-focus: var(--sehfan-bg-alt) !important;
+  --toolbar-field-text-color: var(--sehfan-fg) !important;
+  --toolbar-field-text-color-focus: var(--sehfan-fg) !important;
+  --toolbar-field-border-color: var(--sehfan-hl) !important;
+  --toolbar-field-border-color-focus: var(--sehfan-accent) !important;
+  --urlbar-background-color: var(--sehfan-bg-alt) !important;
+  --urlbar-background-color-focus: var(--sehfan-bg-alt) !important;
+  --urlbar-box-background-color: var(--sehfan-hl) !important;
+  --urlbar-box-background-color-focus: var(--sehfan-hl) !important;
+  --urlbar-box-background-color-hover: var(--sehfan-dim) !important;
+  --urlbar-box-background-color-active: var(--sehfan-dim) !important;
+  --urlbarview-background-color-hover: var(--sehfan-hl) !important;
+  --urlbarview-background-color-selected: var(--sehfan-hl) !important;
+  --urlbarview-text-color-selected: var(--sehfan-fg) !important;
+  --urlbarview-text-color-secondary: var(--sehfan-mid) !important;
+  --urlbarview-text-color-action: var(--sehfan-link) !important;
+  --urlbarview-separator-color: var(--sehfan-hl) !important;
+  --lwt-toolbar-field-highlight: var(--sehfan-accent) !important;
+  --lwt-toolbar-field-highlight-text: var(--sehfan-bg) !important;
+
+  /* sidebar (vertical tabs, bookmarks, history) */
+  --sidebar-background-color: var(--sehfan-bg) !important;
+  --sidebar-text-color: var(--sehfan-fg) !important;
+  --sidebar-border-color: var(--sehfan-hl) !important;
+
+  /* shared design tokens: surfaces, text, accent, buttons, links */
+  --background-color-canvas: var(--sehfan-bg) !important;
+  --background-color-box: var(--sehfan-bg-alt) !important;
+  --background-color-list-item-hover: var(--sehfan-hl) !important;
+  --text-color: var(--sehfan-fg) !important;
+  --text-color-disabled: var(--sehfan-dim) !important;
+  --border-color: var(--sehfan-hl) !important;
+  --focus-outline-color: var(--sehfan-accent) !important;
+  --color-accent-primary: var(--sehfan-accent) !important;
+  --color-accent-primary-hover: var(--sehfan-accent) !important;
+  --color-accent-primary-active: var(--sehfan-accent) !important;
+  --color-accent-primary-selected: var(--sehfan-accent) !important;
+  --color-accent-attention: var(--sehfan-accent) !important;
+  --button-background-color-primary: var(--sehfan-accent) !important;
+  --button-background-color-primary-hover: var(--sehfan-accent) !important;
+  --button-background-color-primary-active: var(--sehfan-accent) !important;
+  --button-text-color-primary: var(--sehfan-bg) !important;
+  --button-text-color-primary-hover: var(--sehfan-bg) !important;
+  --button-text-color-primary-active: var(--sehfan-bg) !important;
+  --link-color: var(--sehfan-link) !important;
+  --link-color-hover: var(--sehfan-link) !important;
+  --link-color-active: var(--sehfan-link) !important;
+  --link-color-visited: #8f8aac !important;
+}
+
+/* menus and panels (these set their colors on the popup itself) */
+:root, menupopup, panel {
+  --panel-background-color: var(--sehfan-bg-alt) !important;
+  --panel-text-color: var(--sehfan-fg) !important;
+  --panel-border-color: var(--sehfan-hl) !important;
+  --panel-separator-color: var(--sehfan-hl) !important;
+}
+
+::selection { background-color: var(--sehfan-accent); color: var(--sehfan-bg); }
