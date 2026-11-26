@@ -1,0 +1,41 @@
+/* Sehfan for Firefox — built-in pages (new tab, settings, blank page). */
+@-moz-document url-prefix("about:"), url-prefix("chrome://") {
+  :root {
+    /* no true white or black: remap Firefox's base tokens */
+    --color-white: #f0f0f0 !important;
+    --color-black: #0f0f0f !important;
+
+    --background-color-canvas: #0f0f0f !important;
+    --background-color-box: #191919 !important;
+    --background-color-list-item-hover: #262626 !important;
+    --text-color: #f0f0f0 !important;
+    --text-color-deemphasized: #808080 !important;
+    --text-color-disabled: #4c4c4c !important;
+    --border-color: #262626 !important;
+    --focus-outline-color: #ac8a8c !important;
+    --color-accent-primary: #ac8a8c !important;
+    --color-accent-primary-hover: #ac8a8c !important;
+    --color-accent-primary-active: #ac8a8c !important;
+    --color-accent-primary-selected: #ac8a8c !important;
+    --button-background-color-primary: #ac8a8c !important;
+    --button-background-color-primary-hover: #ac8a8c !important;
+    --button-background-color-primary-active: #ac8a8c !important;
+    --button-text-color-primary: #0f0f0f !important;
+    --button-text-color-primary-hover: #0f0f0f !important;
+    --button-text-color-primary-active: #0f0f0f !important;
+    --link-color: #8aabac !important;
+    --link-color-hover: #8aabac !important;
+    --link-color-active: #8aabac !important;
+    --link-color-visited: #8f8aac !important;
+
+    --newtab-background-color: #0f0f0f !important;
+    --newtab-background-color-secondary: #191919 !important;
+    --newtab-text-primary-color: #f0f0f0 !important;
+    --newtab-text-secondary-color: #808080 !important;
+    --newtab-border-color: #262626 !important;
+    --newtab-primary-action-background: #ac8a8c !important;
+  }
+}
+@-moz-document url("about:blank") {
+  html:not([class]), html:not([class]) > body:empty { background-color: #0f0f0f; }
+}
