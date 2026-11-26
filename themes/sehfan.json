@@ -1,6 +1,6 @@
 {
   "name": "Sehfan",
-  "base": "dark",
+  "base": "dark-ansi",
   "overrides": {
     "claude": "#ac8a8c",
     "claudeShimmer": "#c49ea0",
@@ -13,13 +13,11 @@
     "permission": "#8f8aac",
     "permissionShimmer": "#a39ec4",
     "remember": "#8f8aac",
-
     "success": "#8aac8b",
     "error": "#ac8a8c",
     "warning": "#c6a679",
     "warningShimmer": "#ceb188",
     "merged": "#ac8aac",
-
     "promptBorder": "#4c4c4c",
     "promptBorderShimmer": "#767676",
     "planMode": "#8aabac",
@@ -29,26 +27,22 @@
     "fastMode": "#c6a679",
     "fastModeShimmer": "#ceb188",
     "effortUltra": "#ac8aac",
-
-    "diffAdded": "#2e362e",
-    "diffRemoved": "#362e2e",
-    "diffAddedDimmed": "#212722",
-    "diffRemovedDimmed": "#272122",
-    "diffAddedWord": "#465647",
-    "diffRemovedWord": "#564647",
-
+    "diffAdded": "ansi256(22)",
+    "diffRemoved": "ansi256(52)",
+    "diffAddedDimmed": "ansi256(22)",
+    "diffRemovedDimmed": "ansi256(52)",
+    "diffAddedWord": "ansi256(28)",
+    "diffRemovedWord": "ansi256(88)",
     "userMessageBackground": "#191919",
-    "userMessageBackgroundHover": "#262626",
+    "userMessageBackgroundHover": "#191919",
     "bashMessageBackgroundColor": "#191919",
     "memoryBackgroundColor": "#191919",
     "selectionBg": "#4c4c4c",
     "composerSidebarBackground": "#191919",
-
     "rate_limit_fill": "#ac8a8c",
     "rate_limit_empty": "#262626",
     "briefLabelYou": "#8aabac",
     "briefLabelClaude": "#ac8a8c",
-
     "red_FOR_SUBAGENTS_ONLY": "#ac8a8c",
     "blue_FOR_SUBAGENTS_ONLY": "#8a98ac",
     "green_FOR_SUBAGENTS_ONLY": "#8aac8b",
@@ -57,7 +51,6 @@
     "orange_FOR_SUBAGENTS_ONLY": "#c6a679",
     "pink_FOR_SUBAGENTS_ONLY": "#ac8aac",
     "cyan_FOR_SUBAGENTS_ONLY": "#8aabac",
-
     "rainbow_red": "#ac8a8c",
     "rainbow_orange": "#c6a679",
     "rainbow_yellow": "#aca98a",
@@ -71,6 +64,15 @@
     "rainbow_green_shimmer": "#9ec49f",
     "rainbow_blue_shimmer": "#a5b4cb",
     "rainbow_indigo_shimmer": "#a39ec4",
-    "rainbow_violet_shimmer": "#c49ec4"
+    "rainbow_violet_shimmer": "#c49ec4",
+    "skill": "#ac8aac",
+    "autoAcceptShimmer": "#c49ec4",
+    "claudeBlue_FOR_SYSTEM_SPINNER": "#8a98ac",
+    "claudeBlueShimmer_FOR_SYSTEM_SPINNER": "#a5b4cb",
+    "professionalBlue": "#8a98ac",
+    "chromeYellow": "#c6a679",
+    "clawd_body": "#ac8a8c",
+    "clawd_background": "#0f0f0f",
+    "background": "#8aabac"
   }
 }
