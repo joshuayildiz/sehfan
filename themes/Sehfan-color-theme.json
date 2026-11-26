@@ -34,7 +34,7 @@
 		"editorHoverWidget.border": "#282828",
 		"editorInlayHint.background": "#1c1c1c",
 		"editorInlayHint.foreground": "#a0a0a0",
-		"editorLineNumber.foreground": "#505050",
+		"editorLineNumber.foreground": "#767676",
 		"editorOverviewRuler.border": "#101010",
 		"editorWarning.foreground": "#ffc799",
 		"editorWidget.background": "#101010",
