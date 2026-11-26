@@ -1,0 +1,34 @@
+[colors]
+draw_bold_text_with_bright_colors = false
+
+[colors.primary]
+background = "#0f0f0f"
+foreground = "#d9d2ce"
+
+[colors.cursor]
+text = "#0f0f0f"
+cursor = "#d9d2ce"
+
+[colors.selection]
+text = "#d9d2ce"
+background = "#262626"
+
+[colors.normal]
+black = "#191919"
+red = "#ac8a8c"
+green = "#8aac8b"
+yellow = "#aca98a"
+blue = "#8f8aac"
+magenta = "#ac8aac"
+cyan = "#8aabac"
+white = "#c5beba"
+
+[colors.bright]
+black = "#767676"
+red = "#ac8a8c"
+green = "#8aac8b"
+yellow = "#c6a679"
+blue = "#8f8aac"
+magenta = "#ac8aac"
+cyan = "#8aabac"
+white = "#d9d2ce"
