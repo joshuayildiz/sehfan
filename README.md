@@ -42,6 +42,16 @@ every sehfan port.
 | Blue | `#8f8aac` |
 | Magenta | `#ac8aac` |
 
+## Credits
+
+sehfan's colors come from [Mountain](https://github.com/mountain-theme/Mountain)
+(its Fuji palette), and it also owes a nod to
+[mountaineer.vim](https://github.com/TheNiteCoder/mountaineer.vim). I don't know
+the people behind either of them, I just liked the themes. Both are MIT licensed.
+
+What sehfan changes: a warmer, softer foreground (`#d9d2ce`), a more readable
+comment grey (`#767676`), and its own syntax color mapping.
+
 ## License
 
 MIT
