@@ -7,3 +7,10 @@ Plasma color scheme, Konsole, Alacritty, btop and a wallpaper.
 
 Open new terminal windows afterwards. Ghostty: [sehfan-ghostty](https://github.com/joshuayildiz/sehfan-ghostty). Firefox: [sehfan-firefox](https://github.com/joshuayildiz/sehfan-firefox). Zed:
 [sehfan-zed](https://github.com/joshuayildiz/sehfan-zed).
+
+## Monitor backlight
+
+For an RGB backlight, use **R 100, G 25, B 30** (0–100 scale) and dim it with the
+backlight's own brightness setting. The palette's rose (`#ac8a8c`, about 67/54/55)
+is too muted for LEDs and comes out near-white, so this is a deliberately
+saturated stand-in that reads as the same rose.

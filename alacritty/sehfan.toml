@@ -3,14 +3,14 @@ draw_bold_text_with_bright_colors = false
 
 [colors.primary]
 background = "#0f0f0f"
-foreground = "#f0f0f0"
+foreground = "#d9d2ce"
 
 [colors.cursor]
 text = "#0f0f0f"
-cursor = "#f0f0f0"
+cursor = "#d9d2ce"
 
 [colors.selection]
-text = "#f0f0f0"
+text = "#d9d2ce"
 background = "#262626"
 
 [colors.normal]
@@ -21,7 +21,7 @@ yellow = "#aca98a"
 blue = "#8f8aac"
 magenta = "#ac8aac"
 cyan = "#8aabac"
-white = "#e7e7e7"
+white = "#c5beba"
 
 [colors.bright]
 black = "#4c4c4c"
@@ -31,4 +31,4 @@ yellow = "#c6a679"
 blue = "#8f8aac"
 magenta = "#ac8aac"
 cyan = "#8aabac"
-white = "#f0f0f0"
+white = "#d9d2ce"

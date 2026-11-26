@@ -5,9 +5,9 @@ Color=15,15,15
 [BackgroundFaint]
 Color=15,15,15
 [Foreground]
-Color=240,240,240
+Color=217,210,206
 [ForegroundIntense]
-Color=240,240,240
+Color=217,210,206
 [ForegroundFaint]
 Color=128,128,128
 [Color0]
@@ -53,11 +53,11 @@ Color=138,171,172
 [Color6Faint]
 Color=138,171,172
 [Color7]
-Color=231,231,231
+Color=197,190,186
 [Color7Intense]
-Color=240,240,240
+Color=217,210,206
 [Color7Faint]
-Color=231,231,231
+Color=197,190,186
 [General]
 Description=Sehfan
 Opacity=1
