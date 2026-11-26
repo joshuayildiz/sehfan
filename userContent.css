@@ -177,3 +177,84 @@
     --prettylights-syntax-metaDiffRange: #8f8aac !important;
   }
 }
+
+/* Lobsters — works whichever color scheme the site picks. */
+@-moz-document domain("lobste.rs") {
+  :root {
+    /* monochrome */
+    --base-bg: 15 15 15 !important;
+    --base-fg: 217 210 206 !important;
+    --base-light: 217 210 206 !important;
+
+    --opacity-fg: 100% !important;
+    --opacity-fg-contrast-13: 100% !important;
+    --opacity-fg-contrast-10: 90% !important;
+    --opacity-fg-contrast-7-5: 78% !important;
+    --opacity-fg-contrast-6: 70% !important;
+    --opacity-fg-contrast-5: 63% !important;
+    --opacity-fg-contrast-4-5: 58% !important;
+
+    --opacity-gradient-lit: 13% !important;
+    --opacity-gradient-shadowed: 3% !important;
+    --opacity-shadow-80: 80% !important;
+    --opacity-shadow-25: 25% !important;
+    --opacity-shadow-10: 10% !important;
+    --opacity-deleted: 0.6 !important;
+
+    /* backgrounds and foregrounds */
+    --color-bg-accent: #ac8a8c !important;
+    --color-bg-target: #262626 !important;
+
+    --color-fg-link: #8aabac !important;
+    --color-fg-link-visited: #8f8aac !important;
+    --color-fg-accent: #ac8a8c !important;
+    --color-fg-negative: #ac8a8c !important;
+    --color-fg-affirmative: #8aac8b !important;
+    --color-fg-author: #ac8aac !important;
+    --color-fg-shape: #4c4c4c !important;
+
+    /* elements */
+    --color-box-bg: #191919 !important;
+    --color-box-bg-shaded: #262626 !important;
+    --color-box-border: #4c4c4c99 !important;
+    --color-box-border-focus: #ac8a8c !important;
+
+    --color-button-bg: #191919 !important;
+    --color-button-bg-shaded: #262626 !important;
+
+    --color-table-header-bg: #262626 !important;
+    --color-table-header-border: #4c4c4c !important;
+    --color-table-row-bg-even: #191919 !important;
+    --color-table-row-bg-odd: #0f0f0f !important;
+    --color-table-row-border: #262626 !important;
+
+    --color-tag-bg: #aca98a26 !important;
+    --color-tag-border: #aca98a66 !important;
+    --color-tag-media-bg: #8aabac26 !important;
+    --color-tag-media-border: #8aabac66 !important;
+    --color-tag-meta-bg: #262626 !important;
+    --color-tag-meta-border: #4c4c4c !important;
+
+    --color-hat-crown-fill: #262626 !important;
+    --color-hat-crown-stroke: #191919 !important;
+    --color-hat-brim-stroke: #262626 !important;
+
+    --color-flash-bg-error: #ac8a8c26 !important;
+    --color-flash-bg-success: #8aac8b26 !important;
+    --color-flash-bg-notice: #8aabac26 !important;
+
+    --color-lobsters-fg-has-suggestions: #c6a679 !important;
+
+    --color-lobsters-tag-special-bg: #ac8a8c26 !important;
+    --color-lobsters-tag-special-border: #ac8a8c66 !important;
+
+    --color-lobsters-hat-sysop-crown-fill: #ac8a8c40 !important;
+    --color-lobsters-hat-sysop-brim-stroke: #ac8a8c26 !important;
+
+    /* mobile */
+    --color-mobile-story-comments-bubble-fill: #262626 !important;
+    --color-mobile-story-comments-bubble-fill-zero: #191919 !important;
+  }
+
+  ::selection { background-color: #ac8a8c66; }
+}

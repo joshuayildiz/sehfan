@@ -3,8 +3,11 @@
 Family warmth for Firefox. Recolors the browser UI (`userChrome.css`) and
 Firefox's built-in pages (`userContent.css`). Written against Firefox 161.
 
-`userContent.css` also recolors github.com. Set GitHub's appearance to
-**Dark default** (Settings → Appearance) for it to apply cleanly.
+`userContent.css` also recolors two websites:
+
+- **github.com**: set GitHub's appearance to **Dark default** (Settings →
+  Appearance) for it to apply cleanly.
+- **lobste.rs**: works with whichever color scheme the site picks.
 
     git clone https://github.com/joshuayildiz/sehfan-firefox && ./sehfan-firefox/install.sh
 
