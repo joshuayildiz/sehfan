@@ -2,13 +2,13 @@
 @-moz-document url-prefix("about:"), url-prefix("chrome://") {
   :root {
     /* no true white or black: remap Firefox's base tokens */
-    --color-white: #f0f0f0 !important;
+    --color-white: #d9d2ce !important;
     --color-black: #0f0f0f !important;
 
     --background-color-canvas: #0f0f0f !important;
     --background-color-box: #191919 !important;
     --background-color-list-item-hover: #262626 !important;
-    --text-color: #f0f0f0 !important;
+    --text-color: #d9d2ce !important;
     --text-color-deemphasized: #808080 !important;
     --text-color-disabled: #4c4c4c !important;
     --border-color: #262626 !important;
@@ -30,7 +30,7 @@
 
     --newtab-background-color: #0f0f0f !important;
     --newtab-background-color-secondary: #191919 !important;
-    --newtab-text-primary-color: #f0f0f0 !important;
+    --newtab-text-primary-color: #d9d2ce !important;
     --newtab-text-secondary-color: #808080 !important;
     --newtab-border-color: #262626 !important;
     --newtab-primary-action-background: #ac8a8c !important;
@@ -38,4 +38,142 @@
 }
 @-moz-document url("about:blank") {
   html:not([class]), html:not([class]) > body:empty { background-color: #0f0f0f; }
+}
+
+/* GitHub — set GitHub's own appearance to "Dark default"; this recolors it. */
+@-moz-document domain("github.com"), domain("gist.github.com") {
+  [data-color-mode] {
+    /* surfaces */
+    --bgColor-default: #0f0f0f !important;
+    --bgColor-muted: #191919 !important;
+    --bgColor-inset: #0f0f0f !important;
+    --bgColor-black: #0f0f0f !important;
+    --bgColor-white: #d9d2ce !important;
+    --bgColor-inverse: #d9d2ce !important;
+    --bgColor-emphasis: #808080 !important;
+    --bgColor-disabled: #191919 !important;
+    --bgColor-neutral-muted: #26262699 !important;
+    --bgColor-neutral-emphasis: #808080 !important;
+    --overlay-bgColor: #191919 !important;
+    --overlay-backdrop-bgColor: #0f0f0f99 !important;
+    --header-bgColor: #0f0f0ff2 !important;
+    --headerSearch-bgColor: #0f0f0f !important;
+    --headerSearch-borderColor: #262626 !important;
+    --menu-bgColor-active: #191919 !important;
+    --sideNav-bgColor-selected: #262626 !important;
+    --avatar-shadow: 0 0 0 2px #0f0f0f !important;
+
+    /* text */
+    --fgColor-default: #d9d2ce !important;
+    --fgColor-muted: #808080 !important;
+    --fgColor-disabled: #4c4c4c !important;
+    --fgColor-white: #d9d2ce !important;
+    --fgColor-black: #0f0f0f !important;
+    --fgColor-onEmphasis: #0f0f0f !important;
+    --fgColor-neutral: #808080 !important;
+    --header-fgColor-default: #d9d2ceb3 !important;
+    --header-fgColor-logo: #d9d2ce !important;
+
+    /* borders */
+    --borderColor-default: #262626 !important;
+    --borderColor-muted: #262626b3 !important;
+    --borderColor-emphasis: #4c4c4c !important;
+    --borderColor-disabled: #2626261a !important;
+    --borderColor-translucent: #d9d2ce26 !important;
+    --header-borderColor-divider: #4c4c4c !important;
+    --shadow-floating-small: 0 0 0 1px #262626, 0 6px 12px -3px #0f0f0f66 !important;
+    --shadow-floating-medium: 0 0 0 1px #262626, 0 8px 16px -4px #0f0f0f66 !important;
+    --shadow-floating-large: 0 0 0 1px #262626, 0 24px 48px 0 #0f0f0f !important;
+    --shadow-floating-xlarge: 0 0 0 1px #262626, 0 32px 64px 0 #0f0f0f !important;
+
+    /* controls and buttons */
+    --control-bgColor-rest: #191919 !important;
+    --control-bgColor-hover: #262626 !important;
+    --control-bgColor-active: #262626 !important;
+    --control-transparent-bgColor-hover: #26262699 !important;
+    --control-transparent-bgColor-active: #262626 !important;
+    --control-transparent-bgColor-selected: #26262699 !important;
+    --control-borderColor-selected: #d9d2ce !important;
+    --control-checked-bgColor-hover: #ac8a8c !important;
+    --control-checked-bgColor-active: #ac8a8c !important;
+    --control-checked-fgColor-disabled: #0f0f0f !important;
+    --controlKnob-bgColor-rest: #262626 !important;
+    --controlKnob-bgColor-checked: #d9d2ce !important;
+    --controlTrack-bgColor-rest: #0f0f0f !important;
+    --controlTrack-bgColor-hover: #191919 !important;
+    --controlTrack-bgColor-active: #262626 !important;
+    --button-primary-bgColor-rest: #8aac8b !important;
+    --button-primary-bgColor-hover: #8aac8b !important;
+    --button-primary-bgColor-active: #8aac8b !important;
+    --button-primary-bgColor-disabled: #8aac8b66 !important;
+    --button-primary-borderColor-disabled: #0000 !important;
+    --button-primary-fgColor-rest: #0f0f0f !important;
+    --button-primary-iconColor-rest: #0f0f0f !important;
+    --button-primary-fgColor-disabled: #0f0f0f99 !important;
+    --button-danger-fgColor-rest: #ac8a8c !important;
+    --control-danger-fgColor-hover: #ac8a8c !important;
+    --control-danger-bgColor-active: #ac8a8c40 !important;
+
+    /* accent (links, focus, selection) */
+    --fgColor-accent: #8aabac !important;
+    --bgColor-accent-emphasis: #ac8a8c !important;
+    --bgColor-accent-muted: #ac8a8c1f !important;
+    --borderColor-accent-emphasis: #ac8a8c !important;
+    --borderColor-accent-muted: #ac8a8c66 !important;
+    --selection-bgColor: #ac8a8c66 !important;
+    --underlineNav-borderColor-active: #ac8a8c !important;
+
+    /* status colors */
+    --fgColor-success: #8aac8b !important;
+    --fgColor-open: #8aac8b !important;
+    --bgColor-success-emphasis: #8aac8b !important;
+    --bgColor-open-emphasis: #8aac8b !important;
+    --bgColor-success-muted: #8aac8b26 !important;
+    --bgColor-open-muted: #8aac8b26 !important;
+    --borderColor-success-emphasis: #8aac8b !important;
+    --borderColor-success-muted: #8aac8b66 !important;
+    --fgColor-attention: #c6a679 !important;
+    --bgColor-attention-emphasis: #c6a679 !important;
+    --bgColor-attention-muted: #c6a67926 !important;
+    --borderColor-attention-emphasis: #c6a679 !important;
+    --borderColor-attention-muted: #c6a67966 !important;
+    --fgColor-severe: #c6a679 !important;
+    --bgColor-severe-emphasis: #c6a679 !important;
+    --bgColor-severe-muted: #c6a67926 !important;
+    --fgColor-danger: #ac8a8c !important;
+    --fgColor-closed: #ac8a8c !important;
+    --bgColor-danger-emphasis: #ac8a8c !important;
+    --bgColor-closed-emphasis: #ac8a8c !important;
+    --bgColor-danger-muted: #ac8a8c26 !important;
+    --bgColor-closed-muted: #ac8a8c26 !important;
+    --borderColor-danger-emphasis: #ac8a8c !important;
+    --borderColor-danger-muted: #ac8a8c66 !important;
+    --fgColor-done: #8f8aac !important;
+    --bgColor-done-emphasis: #8f8aac !important;
+    --bgColor-done-muted: #8f8aac26 !important;
+    --borderColor-done-emphasis: #8f8aac !important;
+    --fgColor-sponsors: #ac8aac !important;
+
+    /* code */
+    --prettylights-syntax-comment: #4c4c4c !important;
+    --prettylights-syntax-keyword: #c6a679 !important;
+    --prettylights-syntax-storageModifierImport: #d9d2ce !important;
+    --prettylights-syntax-entity: #ac8a8c !important;
+    --prettylights-syntax-entityTag: #ac8a8c !important;
+    --prettylights-syntax-string: #ac8aac !important;
+    --prettylights-syntax-stringRegexp: #8aabac !important;
+    --prettylights-syntax-constant: #8f8aac !important;
+    --prettylights-syntax-variable: #aca98a !important;
+    --prettylights-syntax-markup-heading: #ac8a8c !important;
+    --prettylights-syntax-markup-list: #c6a679 !important;
+    --prettylights-syntax-markup-bold: #d9d2ce !important;
+    --prettylights-syntax-markup-italic: #d9d2ce !important;
+    --prettylights-syntax-markup-inserted-text: #8aac8b !important;
+    --prettylights-syntax-markup-inserted-bg: #8aac8b26 !important;
+    --prettylights-syntax-markup-deleted-text: #ac8a8c !important;
+    --prettylights-syntax-markup-deleted-bg: #ac8a8c26 !important;
+    --prettylights-syntax-markup-changed-text: #c6a679 !important;
+    --prettylights-syntax-markup-changed-bg: #c6a67926 !important;
+    --prettylights-syntax-metaDiffRange: #8f8aac !important;
+  }
 }
