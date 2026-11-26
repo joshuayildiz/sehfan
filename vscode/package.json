@@ -1,0 +1,25 @@
+{
+  "name": "sehfan",
+  "displayName": "sehfan",
+  "description": "Family warmth for VSCode",
+  "version": "0.2.0",
+  "engines": {
+    "vscode": "^1.93.0"
+  },
+  "publisher": "mustafabugrayildiz",
+  "repository": {
+    "url": "https://github.com/mustafa-bugra-yildiz/sehfan-vscode"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Sehfan",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Sehfan-color-theme.json"
+      }
+    ]
+  }
+}
