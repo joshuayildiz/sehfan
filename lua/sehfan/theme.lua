@@ -50,7 +50,7 @@ theme.loadSyntax = function()
 		markdownH3Delimiter = { fg = sehfan.sehfan14_gui },
 	}
 
-	syntax.Comment = { fg = sehfan.sehfan3_gui }
+	syntax.Comment = { fg = sehfan.comments }
 	syntax.Conditional = { fg = sehfan.sehfan9_gui } -- normal if, then, else, endif, switch, etc.
 	syntax.Keyword = { fg = sehfan.sehfan9_gui } -- normal for, do, while, etc.
 	syntax.Repeat = { fg = sehfan.sehfan9_gui } -- normal any other keyword
@@ -162,7 +162,7 @@ theme.loadTerminal = function()
 	vim.g.terminal_color_5 = sehfan.sehfan15_gui
 	vim.g.terminal_color_6 = sehfan.sehfan8_gui
 	vim.g.terminal_color_7 = sehfan.sehfan5_gui
-	vim.g.terminal_color_8 = sehfan.sehfan3_gui
+	vim.g.terminal_color_8 = sehfan.comments
 	vim.g.terminal_color_9 = sehfan.sehfan11_gui
 	vim.g.terminal_color_10 = sehfan.sehfan14_gui
 	vim.g.terminal_color_11 = sehfan.sehfan13_gui
@@ -219,7 +219,7 @@ theme.loadTreeSitter = function()
 		TSURI = { fg = sehfan.link }, -- Any URI like a link or email.        TSAnnotation =                                                                  { fg = sehfan.sehfan11_gui },    -- For C++/Dart attributes, annotations that can be attached to the code to denote some kind of meta information.
 	}
 
-	treesitter.TSComment = { fg = sehfan.sehfan3_gui }
+	treesitter.TSComment = { fg = sehfan.comments }
 	treesitter.TSConditional = { fg = sehfan.sehfan9_gui } -- For keywords related to conditionnals.
 	treesitter.TSKeyword = { fg = sehfan.sehfan9_gui } -- For keywords that don't fall in previous categories.
 	treesitter.TSRepeat = { fg = sehfan.sehfan9_gui } -- For keywords related to loops.
