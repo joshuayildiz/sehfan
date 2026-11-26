@@ -30,7 +30,8 @@ every sehfan port.
 | Background | `#0f0f0f` |
 | Background, alternate | `#191919` |
 | Highlight / border | `#262626` |
-| Comments | `#4c4c4c` |
+| Comments, line numbers | `#767676` |
+| Dim surfaces (hover, scrollbars) | `#4c4c4c` |
 | Foreground (warm off-white) | `#d9d2ce` |
 | Foreground, dim | `#c5beba` |
 | Rose (accent) | `#ac8a8c` |
