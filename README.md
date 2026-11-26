@@ -11,7 +11,7 @@ every sehfan port.
 | VS Code | [sehfan-vscode](https://github.com/joshuayildiz/sehfan-vscode) |
 | Zed | [sehfan-zed](https://github.com/joshuayildiz/sehfan-zed) |
 | Ghostty | [sehfan-ghostty](https://github.com/joshuayildiz/sehfan-ghostty) |
-| Firefox | [sehfan-firefox](https://github.com/joshuayildiz/sehfan-firefox) |
+| Firefox (browser UI, built-in pages, github.com) | [sehfan-firefox](https://github.com/joshuayildiz/sehfan-firefox) |
 | CachyOS / KDE Plasma 6 desktop | [sehfan-cachyos](https://github.com/joshuayildiz/sehfan-cachyos) |
 
 ### What the desktop port covers
@@ -31,8 +31,8 @@ every sehfan port.
 | Background, alternate | `#191919` |
 | Highlight / border | `#262626` |
 | Comments | `#4c4c4c` |
-| Foreground | `#f0f0f0` |
-| Foreground, dim | `#e7e7e7` |
+| Foreground (warm off-white) | `#d9d2ce` |
+| Foreground, dim | `#c5beba` |
 | Rose (accent) | `#ac8a8c` |
 | Orange | `#c6a679` |
 | Yellow | `#aca98a` |
