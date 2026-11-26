@@ -27,12 +27,12 @@
         "ghost_element.selected": "#262626",
         "ghost_element.disabled": "#0f0f0f",
         "drop_target.background": "#ac8a8c33",
-        "text": "#f0f0f0",
+        "text": "#d9d2ce",
         "text.muted": "#808080",
         "text.placeholder": "#4c4c4c",
         "text.disabled": "#4c4c4c",
         "text.accent": "#ac8a8c",
-        "icon": "#e7e7e7",
+        "icon": "#c5beba",
         "icon.muted": "#808080",
         "icon.disabled": "#4c4c4c",
         "icon.placeholder": "#4c4c4c",
@@ -54,7 +54,7 @@
         "scrollbar.thumb.border": "#00000000",
         "scrollbar.track.background": "#0f0f0f",
         "scrollbar.track.border": "#191919",
-        "editor.foreground": "#f0f0f0",
+        "editor.foreground": "#d9d2ce",
         "editor.background": "#0f0f0f",
         "editor.gutter.background": "#0f0f0f",
         "editor.subheader.background": "#191919",
@@ -72,8 +72,8 @@
         "editor.document_highlight.bracket_background": "#4c4c4c66",
         "link_text.hover": "#8aabac",
         "terminal.background": "#0f0f0f",
-        "terminal.foreground": "#f0f0f0",
-        "terminal.bright_foreground": "#f0f0f0",
+        "terminal.foreground": "#d9d2ce",
+        "terminal.bright_foreground": "#d9d2ce",
         "terminal.dim_foreground": "#808080",
         "terminal.ansi.black": "#191919",
         "terminal.ansi.red": "#ac8a8c",
@@ -82,7 +82,7 @@
         "terminal.ansi.blue": "#8f8aac",
         "terminal.ansi.magenta": "#ac8aac",
         "terminal.ansi.cyan": "#8aabac",
-        "terminal.ansi.white": "#e7e7e7",
+        "terminal.ansi.white": "#c5beba",
         "terminal.ansi.bright_black": "#4c4c4c",
         "terminal.ansi.bright_red": "#ac8a8c",
         "terminal.ansi.bright_green": "#8aac8b",
@@ -90,7 +90,7 @@
         "terminal.ansi.bright_blue": "#8f8aac",
         "terminal.ansi.bright_magenta": "#ac8aac",
         "terminal.ansi.bright_cyan": "#8aabac",
-        "terminal.ansi.bright_white": "#f0f0f0",
+        "terminal.ansi.bright_white": "#d9d2ce",
         "terminal.ansi.dim_black": "#0f0f0f",
         "terminal.ansi.dim_red": "#ac8a8c",
         "terminal.ansi.dim_green": "#8aac8b",
@@ -143,8 +143,8 @@
         "predictive.border": "#4c4c4c40",
         "players": [
           {
-            "cursor": "#f0f0f0",
-            "background": "#f0f0f0",
+            "cursor": "#d9d2ce",
+            "background": "#d9d2ce",
             "selection": "#ac8a8c40"
           },
           {
@@ -265,7 +265,7 @@
             "font_weight": null
           },
           "string.regex": {
-            "color": "#f0f0f0",
+            "color": "#d9d2ce",
             "font_style": null,
             "font_weight": null
           },
@@ -290,12 +290,12 @@
             "font_weight": null
           },
           "constant.builtin": {
-            "color": "#f0f0f0",
+            "color": "#d9d2ce",
             "font_style": null,
             "font_weight": null
           },
           "variable": {
-            "color": "#f0f0f0",
+            "color": "#d9d2ce",
             "font_style": null,
             "font_weight": null
           },
@@ -355,7 +355,7 @@
             "font_weight": null
           },
           "embedded": {
-            "color": "#f0f0f0",
+            "color": "#d9d2ce",
             "font_style": null,
             "font_weight": null
           },
@@ -365,7 +365,7 @@
             "font_weight": null
           },
           "primary": {
-            "color": "#f0f0f0",
+            "color": "#d9d2ce",
             "font_style": null,
             "font_weight": null
           },
@@ -385,12 +385,12 @@
             "font_weight": 700
           },
           "emphasis": {
-            "color": "#f0f0f0",
+            "color": "#d9d2ce",
             "font_style": "italic",
             "font_weight": null
           },
           "emphasis.strong": {
-            "color": "#f0f0f0",
+            "color": "#d9d2ce",
             "font_style": null,
             "font_weight": 700
           },
