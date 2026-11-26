@@ -1,0 +1,46 @@
+# sehfan
+
+Family warmth for your editor, browser and desktop. This repo is the index of
+every sehfan port.
+
+## Ports
+
+| Target | Repo |
+|---|---|
+| Neovim | [sehfan.nvim](https://github.com/joshuayildiz/sehfan.nvim) |
+| VS Code | [sehfan-vscode](https://github.com/joshuayildiz/sehfan-vscode) |
+| Zed | [sehfan-zed](https://github.com/joshuayildiz/sehfan-zed) |
+| Ghostty | [sehfan-ghostty](https://github.com/joshuayildiz/sehfan-ghostty) |
+| Firefox | [sehfan-firefox](https://github.com/joshuayildiz/sehfan-firefox) |
+| CachyOS / KDE Plasma 6 desktop | [sehfan-cachyos](https://github.com/joshuayildiz/sehfan-cachyos) |
+
+### What the desktop port covers
+
+- KDE Plasma 6 color scheme (Qt apps, panels, Breeze window decorations)
+- GTK apps, through Plasma's Breeze GTK color sync
+- Konsole
+- Alacritty
+- btop
+- Wallpaper (2560×1440, SVG source included)
+
+## Palette
+
+| Role | Hex |
+|---|---|
+| Background | `#0f0f0f` |
+| Background, alternate | `#191919` |
+| Highlight / border | `#262626` |
+| Comments | `#4c4c4c` |
+| Foreground | `#f0f0f0` |
+| Foreground, dim | `#e7e7e7` |
+| Rose (accent) | `#ac8a8c` |
+| Orange | `#c6a679` |
+| Yellow | `#aca98a` |
+| Green | `#8aac8b` |
+| Cyan | `#8aabac` |
+| Blue | `#8f8aac` |
+| Magenta | `#ac8aac` |
+
+## License
+
+MIT
