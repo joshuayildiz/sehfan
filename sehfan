@@ -21,6 +21,13 @@ palette = 13=#ac8aac
 palette = 14=#8aabac
 palette = 15=#d9d2ce
 
+# diff backgrounds: dark green / dark red slots of the 256-color palette,
+# softened (used by sehfan-claude-code and other diff tools)
+palette = 22=#1c2e1e
+palette = 28=#2f5232
+palette = 52=#331f22
+palette = 88=#5a3238
+
 # window chrome (titlebar and tab bar) follows the theme instead of the system
 window-theme = ghostty
 window-titlebar-background = #0f0f0f
