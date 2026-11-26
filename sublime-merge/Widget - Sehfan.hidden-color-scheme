@@ -1,0 +1,25 @@
+// Input fields: find bar, quick panel, console input.
+{
+	"name": "Sehfan Widgets",
+	"globals":
+	{
+		"foreground": "#d9d2ce",
+		"background": "#191919",
+		"caret": "#ac8a8c",
+		"invisibles": "#4c4c4c",
+		"selection": "#262626",
+		"selection_border": "transparent",
+		"inactive_selection": "#262626",
+		"inactive_selection_border": "transparent",
+		"bracket_contents_options": "stippled_underline",
+	},
+	"rules":
+	[
+		{ "scope": "comment", "foreground": "#767676" },
+		{ "scope": "keyword, storage, keyword.operator", "foreground": "#c6a679" },
+		{ "scope": "constant", "foreground": "#8f8aac" },
+		{ "scope": "string", "foreground": "#ac8aac" },
+		{ "scope": "constant.character.escape", "foreground": "#8f8aac" },
+		{ "scope": "punctuation", "foreground": "#ac8a8c" }
+	]
+}

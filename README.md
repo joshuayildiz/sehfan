@@ -1,19 +1,29 @@
 # sehfan
 
-Family warmth for your editor, browser and desktop. This repo is the index of
-every sehfan port.
+Family warmth for your editor, browser and desktop. Every sehfan port lives in
+this repo, one directory each.
+
+## Install
+
+    git clone https://github.com/joshuayildiz/sehfan && ./sehfan/install.sh
+
+The script lists the ports and asks which to install. Nothing is selected by
+default: type the numbers you want, or `a` for all. To skip the prompt, name the
+ports: `./install.sh ghostty zed`, or `./install.sh all`.
 
 ## Ports
 
-| Target | Repo |
+| Target | Directory |
 |---|---|
-| Neovim | [sehfan.nvim](https://github.com/joshuayildiz/sehfan.nvim) |
-| VS Code | [sehfan-vscode](https://github.com/joshuayildiz/sehfan-vscode) |
-| Zed | [sehfan-zed](https://github.com/joshuayildiz/sehfan-zed) |
-| Claude Code (terminal) | [sehfan-claude-code](https://github.com/joshuayildiz/sehfan-claude-code) |
-| Ghostty | [sehfan-ghostty](https://github.com/joshuayildiz/sehfan-ghostty) |
-| Firefox (browser UI, built-in pages, github.com, lobste.rs, youtube.com) | [sehfan-firefox](https://github.com/joshuayildiz/sehfan-firefox) |
-| CachyOS / KDE Plasma 6 desktop | [sehfan-cachyos](https://github.com/joshuayildiz/sehfan-cachyos) |
+| Neovim | [nvim](nvim) |
+| VS Code | [vscode](vscode) |
+| Zed | [zed](zed) |
+| Sublime Text | [sublime-text](sublime-text) |
+| Sublime Merge | [sublime-merge](sublime-merge) |
+| Claude Code (terminal) | [claude-code](claude-code) |
+| Ghostty | [ghostty](ghostty) |
+| Firefox (browser UI, built-in pages, github.com, lobste.rs, youtube.com) | [firefox](firefox) |
+| CachyOS / KDE Plasma 6 desktop | [cachyos](cachyos) |
 
 ### What the desktop port covers
 

@@ -1,12 +1,14 @@
-# sehfan-cachyos
+# sehfan for CachyOS
 
-The [sehfan](https://github.com/joshuayildiz/sehfan.nvim) colorscheme for a CachyOS / KDE Plasma 6 desktop:
+The [sehfan](..) colorscheme for a CachyOS / KDE Plasma 6 desktop:
 Plasma color scheme, Konsole, Alacritty, btop and a wallpaper.
 
-    git clone https://github.com/joshuayildiz/sehfan-cachyos && ./sehfan-cachyos/install.sh
+    ./install.sh cachyos
 
-Open new terminal windows afterwards. Ghostty: [sehfan-ghostty](https://github.com/joshuayildiz/sehfan-ghostty). Firefox: [sehfan-firefox](https://github.com/joshuayildiz/sehfan-firefox). Zed:
-[sehfan-zed](https://github.com/joshuayildiz/sehfan-zed).
+from the root of this repo.
+
+Open new terminal windows afterwards. Ghostty, Firefox and Zed have their own ports:
+[ghostty](../ghostty), [firefox](../firefox), [zed](../zed).
 
 ## Monitor backlight
 
@@ -20,4 +22,4 @@ saturated stand-in that reads as the same rose.
 The colors come from [Mountain](https://github.com/mountain-theme/Mountain), with
 a nod to [mountaineer.vim](https://github.com/TheNiteCoder/mountaineer.vim). I
 don't know the people behind either of them, I just liked the themes. See
-[sehfan](https://github.com/joshuayildiz/sehfan) for the palette and every port.
+[the main README](..) for the palette and every port.

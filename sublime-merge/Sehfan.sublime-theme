@@ -1,0 +1,117 @@
+// Sehfan for Sublime Merge: the stock dark theme with the Sehfan greys and rose accent.
+{
+	"extends": "Merge Dark.sublime-theme",
+	"variables":
+	{
+		"text-heading": "#d9d2ce",
+		"text": "#c5beba",
+
+		// Palette
+		"red": "#ac8a8c",
+		"orange": "#c6a679",
+		"yellow": "#aca98a",
+		"green": "#8aac8b",
+		"teal": "#8aabac",
+		"blue": "#8f8aac",
+		"purple": "#8f8aac",
+		"magenta": "#ac8aac",
+
+		"medium_gray-light": "#808080",
+		"medium_gray": "#767676",
+		"medium_gray-dark": "#4c4c4c",
+		"dark_gray-lightest": "#191919",
+		"dark_gray-light": "#191919",
+		"dark_gray-medium": "#0f0f0f",
+		"dark_gray": "#0f0f0f",
+
+		// Header
+		"header_bg": "#0f0f0f",
+		"header_button_bg": "#262626",
+		"icon_button_fg": "#d9d2ce",
+
+		"link_label_color": "#8aabac",
+		"focus_highlight_color": "#ac8a8c",
+		"output_running_fg": "#ac8a8c",
+
+		// Side bar
+		"side_bar_container_bg": "#0f0f0f",
+		"location_bar_heading_shadow": "transparent",
+		"location_bar_row_bg-hover": "#191919",
+		"disclosure_fg": "#c5beba",
+
+		// Commit list
+		"commit_list_bg": "#0f0f0f",
+		"commit_row_bg-hover": "#191919",
+
+		"commit_edge_0": "#ac8a8c",
+		"commit_edge_1": "#c6a679",
+		"commit_edge_2": "#8aac8b",
+		"commit_edge_3": "#8aabac",
+		"commit_edge_4": "#8f8aac",
+		"commit_edge_5": "#ac8aac",
+
+		"commit_annotation_fg_inverted": "#0f0f0f",
+		"commit_annotation_bg": "#191919",
+
+		// Table of contents
+		"table_of_contents_row_bg": "#262626",
+
+		// Diff headers
+		"hunk_button_fg": "#d9d2ce",
+		"file_header_bg": "#262626",
+		"file_header_bg-hover": "#303030",
+		"hunk_header_bg": "#191919",
+		"untracked_header_bg": "#191919",
+		"untracked_header_bg-hover": "#262626",
+
+		// Buttons
+		"button_bg": "color(#d9d2ce a(0.15))",
+		"highlighted_button_light_bg": "#ac8a8c",
+		"highlighted_button_light_fg": "#0f0f0f",
+		"highlighted_button_dark_bg": "color(#ac8a8c l(- 6%))",
+		"highlighted_button_dark_fg": "#0f0f0f",
+		"highlighted_button_shadow": "transparent",
+
+		"toggle_button_bg": "#262626",
+		"toggle_button_bg-details": "#4c4c4c",
+
+		// Tabs
+		"tab_bar_bg": "#0f0f0f",
+		"tab_separator_bg": "#262626",
+		"repository_tab_bar_bg": "#0f0f0f",
+		"repository_tab_bar_border_bg": "#262626",
+
+		"radio_selected": "#ac8a8c",
+		"radio_border-selected": "#ac8a8c",
+		"checkbox_selected": "#ac8a8c",
+		"checkbox_border-selected": "#ac8a8c",
+
+		// Dialogs, quick panel
+		"dialog_bg": "#191919",
+		"dialog_button_bg": "#4c4c4c",
+		"quick_panel_bg": "#191919",
+		"quick_panel_row_bg": "#262626",
+		"quick_panel_fg-match": "#ac8a8c",
+		"quick_panel_fg-selected-match": "#ac8a8c",
+		"quick_panel_path_fg": "#767676",
+		"quick_panel_path_fg-selected": "#808080",
+		"switch_repo_bg": "#191919",
+
+		"preferences_overlay_bg": "#0f0f0f",
+		"preferences_section_table_bg": "#191919",
+
+		"progress_fg": "color(#ac8a8c a(0.5))",
+
+		"tool_tip_bg": "#191919",
+		"tool_tip_fg": "#d9d2ce",
+		"tool_tip_border": "#262626",
+
+		"loading_ball_1": "#4c4c4c",
+		"loading_ball_2": "#ac8a8c",
+
+		"preview_fg": "#d9d2ce",
+
+		"file_badge_unmerged_fg": "#0f0f0f",
+	},
+	"rules": []
+}

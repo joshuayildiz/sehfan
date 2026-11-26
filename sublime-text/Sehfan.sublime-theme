@@ -1,0 +1,77 @@
+// Sehfan for Sublime Text: the stock dark theme with the Sehfan greys and rose accent.
+{
+	"extends": "Default Dark.sublime-theme",
+	"variables":
+	{
+		"base_hue": "hsl(0, 0%, 50%)",
+
+		"ui_bg": "#0f0f0f",
+		"text_fg": "#d9d2ce",
+		"link_fg": "#8aabac",
+
+		"button_bg": "#262626",
+
+		"sidebar_bg": "#0f0f0f",
+		"sidebar_row_selected": "#262626",
+		"sidebar_heading": "#d9d2ce",
+		"sidebar_label": "#c5beba",
+		"sidebar_label_selected": "#d9d2ce",
+		"sidebar_label_ignored": "#767676",
+
+		"vcs_untracked": "#767676",
+
+		"panel_bg": "#0f0f0f",
+		"switch_project_bg": "#191919",
+
+		"progress_bar_fg": "#ac8a8c",
+
+		"dialog_bg": "#191919",
+		"dialog_button_bg": "#4c4c4c",
+
+		"icon_button_highlight": "#262626",
+
+		"tool_tip_bg": "#191919",
+		"tool_tip_fg": "#d9d2ce",
+
+		// Tab bar sits one step above the editor background; the selected tab
+		// takes the editor background.
+		"tabset_dark_tint_mod": "color(white a(0.04))",
+		"tabset_dark_bg": "#191919",
+		"tabset_medium_dark_tint_mod": "color(white a(0.04))",
+		"tabset_medium_dark_bg": "#191919",
+
+		"file_tab_unselected_label_color": "#808080",
+		"file_tab_selected_label_color": "#d9d2ce",
+		"file_tab_angled_unselected_label_color": "#808080",
+
+		"overlay_bg": "#191919",
+
+		"quick_panel_label_color": "#c5beba",
+		"quick_panel_path_label_color": "#767676",
+		"quick_panel_matched_label_color": "#ac8a8c",
+		"quick_panel_matched_path_label_color": "#ac8a8c",
+		"quick_panel_selected_row_bg": "#262626",
+		"quick_panel_selected_label_color": "#d9d2ce",
+		"quick_panel_selected_path_label_color": "#808080",
+		"quick_panel_selected_matched_label_color": "#ac8a8c",
+		"quick_panel_selected_matched_path_label_color": "#ac8a8c",
+
+		"status_bar_bg": "#0f0f0f",
+		"status_bar_label_color": "#c5beba",
+
+		"radio_selected": "#ac8a8c",
+		"radio_border-selected": "#ac8a8c",
+		"checkbox_selected": "#ac8a8c",
+		"checkbox_border-selected": "#ac8a8c",
+	},
+	"rules":
+	[
+		{
+			"class": "title_bar",
+			"settings": ["themed_title_bar"],
+			"bg": "#0f0f0f",
+			"fg": "#d9d2ce",
+			"style": "dark"
+		},
+	]
+}

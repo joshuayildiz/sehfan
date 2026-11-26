@@ -22,7 +22,7 @@ palette = 14=#8aabac
 palette = 15=#d9d2ce
 
 # diff backgrounds: dark green / dark red slots of the 256-color palette,
-# softened (used by sehfan-claude-code and other diff tools)
+# softened (used by the Claude Code port and other diff tools)
 palette = 22=#1c2e1e
 palette = 28=#2f5232
 palette = 52=#331f22

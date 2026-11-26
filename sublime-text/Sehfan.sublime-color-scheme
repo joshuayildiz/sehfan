@@ -1,0 +1,286 @@
+{
+	"name": "Sehfan",
+	"author": "joshuayildiz",
+	"variables":
+	{
+		"bg": "#0f0f0f",
+		"bg_alt": "#191919",
+		"highlight": "#262626",
+		"dim": "#4c4c4c",
+		"comment": "#767676",
+		"fg": "#d9d2ce",
+		"fg_dim": "#c5beba",
+		"rose": "#ac8a8c",
+		"orange": "#c6a679",
+		"yellow": "#aca98a",
+		"green": "#8aac8b",
+		"cyan": "#8aabac",
+		"blue": "#8f8aac",
+		"magenta": "#ac8aac"
+	},
+	"globals":
+	{
+		"background": "var(bg)",
+		"foreground": "var(fg)",
+		"accent": "var(rose)",
+		"caret": "var(rose)",
+		"block_caret": "color(var(rose) alpha(0.6))",
+		"line_highlight": "var(bg_alt)",
+		"selection": "var(highlight)",
+		"selection_border": "var(highlight)",
+		"inactive_selection": "var(bg_alt)",
+		"misspelling": "var(rose)",
+		"shadow": "color(#000000 alpha(0.25))",
+		"gutter": "var(bg)",
+		"gutter_foreground": "var(comment)",
+		"gutter_foreground_highlight": "var(rose)",
+		"invisibles": "var(highlight)",
+		"guide": "var(bg_alt)",
+		"active_guide": "var(dim)",
+		"stack_guide": "var(highlight)",
+		"highlight": "var(rose)",
+		"find_highlight": "var(orange)",
+		"find_highlight_foreground": "var(bg)",
+		"scroll_highlight": "var(orange)",
+		"scroll_selected_highlight": "var(rose)",
+		"brackets_options": "underline",
+		"brackets_foreground": "var(rose)",
+		"bracket_contents_options": "underline",
+		"bracket_contents_foreground": "var(dim)",
+		"tags_options": "stippled_underline",
+		"tags_foreground": "var(rose)",
+		"line_diff_added": "var(green)",
+		"line_diff_modified": "var(yellow)",
+		"line_diff_deleted": "var(rose)",
+		"line_diff_width": "2"
+	},
+	"rules":
+	[
+		{
+			"name": "Comment",
+			"scope": "comment, punctuation.definition.comment",
+			"foreground": "var(comment)"
+		},
+		{
+			"name": "Punctuation",
+			"scope": "punctuation",
+			"foreground": "var(rose)"
+		},
+		{
+			"name": "Keyword, operator, storage",
+			"scope": "keyword, storage, keyword.operator, meta.preprocessor, entity.name.label",
+			"foreground": "var(orange)"
+		},
+		{
+			"name": "Type",
+			"scope": "storage.type, support.type, support.class, entity.name.type, entity.name.class, entity.name.struct, entity.name.enum, entity.name.union, entity.name.trait, entity.name.interface, entity.other.inherited-class",
+			"foreground": "var(orange)"
+		},
+		{
+			"name": "Function",
+			"scope": "entity.name.function, variable.function, support.function, meta.function-call.generic",
+			"foreground": "var(rose)"
+		},
+		{
+			"name": "Variable",
+			"scope": "variable",
+			"foreground": "var(fg)"
+		},
+		{
+			"name": "Special variable (self, this, super)",
+			"scope": "variable.language",
+			"foreground": "var(orange)"
+		},
+		{
+			"name": "Parameter",
+			"scope": "variable.parameter",
+			"foreground": "var(yellow)"
+		},
+		{
+			"name": "Property",
+			"scope": "variable.other.member, variable.other.property, meta.property.object, support.type.property-name, entity.name.tag.yaml, meta.mapping.key string, meta.mapping.key punctuation.definition.string",
+			"foreground": "var(yellow)",
+			"font_style": ""
+		},
+		{
+			"name": "Constant",
+			"scope": "constant, constant.other.symbol, support.constant",
+			"foreground": "var(blue)"
+		},
+		{
+			"name": "Number",
+			"scope": "constant.numeric",
+			"foreground": "var(rose)"
+		},
+		{
+			"name": "Boolean, null",
+			"scope": "constant.language",
+			"foreground": "var(orange)"
+		},
+		{
+			"name": "String",
+			"scope": "string, punctuation.definition.string",
+			"foreground": "var(magenta)",
+			"font_style": "italic"
+		},
+		{
+			"name": "String escape, placeholder",
+			"scope": "constant.character.escape, constant.other.placeholder",
+			"foreground": "var(blue)",
+			"font_style": ""
+		},
+		{
+			"name": "Regular expression",
+			"scope": "string.regexp",
+			"foreground": "var(fg)",
+			"font_style": ""
+		},
+		{
+			"name": "Embedded, interpolation",
+			"scope": "meta.interpolation, source source.embedded",
+			"foreground": "var(fg)",
+			"font_style": ""
+		},
+		{
+			"name": "Namespace",
+			"scope": "entity.name.namespace, entity.name.module",
+			"foreground": "var(rose)"
+		},
+		{
+			"name": "Tag",
+			"scope": "entity.name.tag",
+			"foreground": "var(rose)"
+		},
+		{
+			"name": "Attribute, annotation",
+			"scope": "entity.other.attribute-name, meta.annotation, variable.annotation",
+			"foreground": "var(rose)"
+		},
+		{
+			"name": "Invalid",
+			"scope": "invalid",
+			"foreground": "var(rose)",
+			"font_style": "bold underline"
+		},
+		{
+			"name": "Heading",
+			"scope": "markup.heading, entity.name.section, punctuation.definition.heading",
+			"foreground": "var(rose)",
+			"font_style": "bold"
+		},
+		{
+			"name": "Bold",
+			"scope": "markup.bold",
+			"foreground": "var(fg)",
+			"font_style": "bold"
+		},
+		{
+			"name": "Italic",
+			"scope": "markup.italic",
+			"foreground": "var(fg)",
+			"font_style": "italic"
+		},
+		{
+			"name": "Link",
+			"scope": "markup.underline.link, string.other.link, meta.link",
+			"foreground": "var(cyan)",
+			"font_style": ""
+		},
+		{
+			"name": "Inline code, code block",
+			"scope": "markup.raw",
+			"foreground": "var(magenta)"
+		},
+		{
+			"name": "Quote",
+			"scope": "markup.quote",
+			"foreground": "var(comment)"
+		},
+		{
+			"name": "Diff header",
+			"scope": "meta.diff, meta.diff.header, meta.diff.range",
+			"foreground": "var(cyan)"
+		},
+		{
+			"name": "Diff deleted",
+			"scope": "markup.deleted",
+			"foreground": "var(rose)"
+		},
+		{
+			"name": "Diff inserted",
+			"scope": "markup.inserted",
+			"foreground": "var(green)"
+		},
+		{
+			"name": "Diff changed",
+			"scope": "markup.changed",
+			"foreground": "var(yellow)"
+		},
+
+		// Sublime Merge diff, merge and blame views (ignored by Sublime Text)
+		{
+			"scope": "diff.deleted",
+			"background": "color(var(rose) alpha(0.15))"
+		},
+		{
+			"scope": "diff.deleted.char",
+			"background": "color(var(rose) alpha(0.35))"
+		},
+		{
+			"scope": "diff.inserted",
+			"background": "color(var(green) alpha(0.15))"
+		},
+		{
+			"scope": "diff.inserted.char",
+			"background": "color(var(green) alpha(0.35))"
+		},
+		{
+			"scope": "diff.deleted.side-by-side, diff.inserted.side-by-side, diff.fill",
+			"background": "var(bg_alt)"
+		},
+		{
+			"scope": "diff.inserted.merge-left",
+			"background": "color(var(cyan) alpha(0.15))"
+		},
+		{
+			"scope": "diff.inserted.char.merge-left",
+			"background": "color(var(cyan) alpha(0.35))"
+		},
+		{
+			"scope": "diff.border.merge-left",
+			"background": "color(var(cyan) alpha(0.5))"
+		},
+		{
+			"scope": "diff.inserted.merge-right",
+			"background": "color(var(yellow) alpha(0.15))"
+		},
+		{
+			"scope": "diff.inserted.char.merge-right",
+			"background": "color(var(yellow) alpha(0.35))"
+		},
+		{
+			"scope": "diff.border.merge-right",
+			"background": "color(var(yellow) alpha(0.5))"
+		},
+		{
+			"scope": "diff.border.merge-conflict",
+			"background": "color(var(rose) alpha(0.6))"
+		},
+		{
+			"scope": "diff.border.merge-merged",
+			"background": "color(var(fg_dim) alpha(0.3))"
+		},
+		{
+			"scope": "blame.border",
+			"background": "var(highlight)"
+		},
+		{
+			"scope": "blame.age-icon",
+			"foreground": "var(fg)"
+		},
+		{
+			"scope": "source.sublime-merge.preferences.git_binary",
+			"foreground": "var(fg)"
+		}
+	]
+}
