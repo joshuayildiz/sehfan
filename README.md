@@ -1,7 +1,7 @@
 # sehfan
 
 Family warmth for your editor, browser and desktop. Every sehfan port lives in
-this repo, one directory each.
+this repo, one directory each under [themes](themes).
 
 ## Install
 
@@ -15,26 +15,21 @@ ports: `./install.sh ghostty zed`, or `./install.sh all`.
 
 | Target | Directory |
 |---|---|
-| Neovim | [nvim](nvim) |
-| VS Code | [vscode](vscode) |
-| Zed | [zed](zed) |
-| Sublime Text | [sublime-text](sublime-text) |
-| Sublime Merge | [sublime-merge](sublime-merge) |
-| Claude Code (terminal) | [claude-code](claude-code) |
-| Ghostty | [ghostty](ghostty) |
-| Firefox (browser UI, built-in pages, github.com, lobste.rs, youtube.com, app.slack.com) | [firefox](firefox) |
-| Telegram Desktop | [telegram](telegram) |
-| Slack (sidebar theme; the rest of the web app is in the Firefox port) | [slack](slack) |
-| CachyOS / KDE Plasma 6 desktop | [cachyos](cachyos) |
-
-### What the desktop port covers
-
-- KDE Plasma 6 color scheme (Qt apps, panels, Breeze window decorations)
-- GTK apps, through Plasma's Breeze GTK color sync
-- Konsole
-- Alacritty
-- btop
-- Wallpaper (2560×1440, SVG source included)
+| Neovim | [nvim](themes/nvim) |
+| VS Code | [vscode](themes/vscode) |
+| Zed | [zed](themes/zed) |
+| Sublime Text | [sublime-text](themes/sublime-text) |
+| Sublime Merge | [sublime-merge](themes/sublime-merge) |
+| Claude Code (terminal) | [claude-code](themes/claude-code) |
+| Ghostty | [ghostty](themes/ghostty) |
+| Firefox (browser UI, built-in pages, github.com, lobste.rs, youtube.com, app.slack.com) | [firefox](themes/firefox) |
+| Telegram Desktop | [telegram](themes/telegram) |
+| Slack (sidebar theme; the rest of the web app is in the Firefox port) | [slack](themes/slack) |
+| KDE Plasma 6 (Qt apps, panels, Breeze window decorations, GTK apps through Plasma's color sync) | [kde](themes/kde) |
+| Konsole | [konsole](themes/konsole) |
+| Alacritty | [alacritty](themes/alacritty) |
+| btop | [btop](themes/btop) |
+| Wallpaper (2560×1440, SVG source included) | [wallpaper](themes/wallpaper) |
 
 ## Palette
 

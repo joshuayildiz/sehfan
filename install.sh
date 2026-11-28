@@ -8,7 +8,7 @@
 set -u
 cd "$(dirname "$0")"
 
-PORTS="nvim vscode zed sublime-text sublime-merge claude-code ghostty firefox telegram slack cachyos"
+PORTS="nvim vscode zed sublime-text sublime-merge claude-code ghostty firefox telegram slack kde konsole alacritty btop wallpaper"
 
 label() {
 	case $1 in
@@ -22,7 +22,11 @@ label() {
 		firefox)       echo "Firefox" ;;
 		telegram)      echo "Telegram Desktop" ;;
 		slack)         echo "Slack" ;;
-		cachyos)       echo "CachyOS / KDE Plasma 6 desktop (Konsole, Alacritty, btop, wallpaper)" ;;
+		kde)           echo "KDE Plasma 6" ;;
+		konsole)       echo "Konsole" ;;
+		alacritty)     echo "Alacritty" ;;
+		btop)          echo "btop" ;;
+		wallpaper)     echo "Wallpaper" ;;
 	esac
 }
 
@@ -71,7 +75,7 @@ failed=""
 for p in $selected; do
 	echo
 	echo "== $(label "$p")"
-	sh "$p/install.sh" || failed="$failed $p"
+	sh "themes/$p/install.sh" || failed="$failed $p"
 done
 
 if [ -n "$failed" ]; then
