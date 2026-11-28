@@ -3,7 +3,7 @@
 Family warmth for Firefox. Recolors the browser UI (`userChrome.css`) and
 Firefox's built-in pages (`userContent.css`). Written against Firefox 161.
 
-`userContent.css` also recolors three websites:
+`userContent.css` also recolors four websites:
 
 - **github.com**: set GitHub's appearance to **Dark default** (Settings →
   Appearance) for it to apply cleanly.
@@ -12,6 +12,13 @@ Firefox's built-in pages (`userContent.css`). Written against Firefox 161.
   only the red progress bar is recolored. YouTube scrambles its variable names, so this
   section is generated: run `python3 tools/gen-youtube.py` and reinstall if
   YouTube's original colors come back after one of its updates.
+- **app.slack.com**: applies to Slack's dark appearance (Preferences →
+  Appearance → Dark). The sidebar and top bar follow the theme chosen inside
+  Slack, so also import the string from [../slack](../slack). Solid buttons
+  and badges use the palette at half strength so Slack's light text stays
+  readable on them. This section is generated too: run
+  `python3 tools/gen-slack.py` and reinstall if Slack's original colors come
+  back.
 
 Turn off Dark Reader (or similar extensions) on these sites, or it will
 repaint them with its own colors.

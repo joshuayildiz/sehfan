@@ -22,8 +22,9 @@ ports: `./install.sh ghostty zed`, or `./install.sh all`.
 | Sublime Merge | [sublime-merge](sublime-merge) |
 | Claude Code (terminal) | [claude-code](claude-code) |
 | Ghostty | [ghostty](ghostty) |
-| Firefox (browser UI, built-in pages, github.com, lobste.rs, youtube.com) | [firefox](firefox) |
+| Firefox (browser UI, built-in pages, github.com, lobste.rs, youtube.com, app.slack.com) | [firefox](firefox) |
 | Telegram Desktop | [telegram](telegram) |
+| Slack (sidebar theme; the rest of the web app is in the Firefox port) | [slack](slack) |
 | CachyOS / KDE Plasma 6 desktop | [cachyos](cachyos) |
 
 ### What the desktop port covers

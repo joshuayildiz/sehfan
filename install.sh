@@ -8,7 +8,7 @@
 set -u
 cd "$(dirname "$0")"
 
-PORTS="nvim vscode zed sublime-text sublime-merge claude-code ghostty firefox telegram cachyos"
+PORTS="nvim vscode zed sublime-text sublime-merge claude-code ghostty firefox telegram slack cachyos"
 
 label() {
 	case $1 in
@@ -21,6 +21,7 @@ label() {
 		ghostty)       echo "Ghostty" ;;
 		firefox)       echo "Firefox" ;;
 		telegram)      echo "Telegram Desktop" ;;
+		slack)         echo "Slack" ;;
 		cachyos)       echo "CachyOS / KDE Plasma 6 desktop (Konsole, Alacritty, btop, wallpaper)" ;;
 	esac
 }
